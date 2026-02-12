@@ -149,8 +149,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 12bc670ffee95a94cb0f669e6681e2f5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  steerSpeed: 6
-  moveSpeed: 0.3
+  steerSpeed: 270
+  moveSpeed: 20
 --- !u!212 &252176255
 SpriteRenderer:
   m_ObjectHideFlags: 0
