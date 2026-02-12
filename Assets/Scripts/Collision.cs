@@ -6,4 +6,9 @@ public class Collision : MonoBehaviour
     {
         Debug.Log("Binangga ng Capsule yung Circle Object");
     }
+
+    void OnTriggerEnter2D(Collider2D collision)
+    {
+        Debug.Log("Na Trigger ng Capsule ang Square");
+    }
 }
