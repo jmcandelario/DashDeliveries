@@ -2,8 +2,8 @@ using UnityEngine;
 
 public class Driver : MonoBehaviour
 {
-    float steerSpeed = 6f;
-    float moveSpeed = 0.5f;
+    [SerializeField] float steerSpeed = 6f;
+    [SerializeField] float moveSpeed = 0.5f;
     void Start()
     {
         
