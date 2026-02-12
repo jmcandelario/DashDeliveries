@@ -9,25 +9,30 @@ public class Driver : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        float move = 0f;
+        float steer = 0f;
+        
+
+
         if (Keyboard.current.wKey.isPressed)
         {
-            Debug.Log("We are pushing forward");
+            move = 1f;
         }
         else if (Keyboard.current.sKey.isPressed)
         {
-            Debug.Log("We are pushing backward");
+            move = -1f;
         }
         if (Keyboard.current.aKey.isPressed)
         {
-            Debug.Log("We are pushing Left");
+            steer = 1f;
         }
         else if (Keyboard.current.dKey.isPressed)
         {
-            Debug.Log("We are pushing Right");
+            steer = -1f;
         }
 
-
-        transform.Rotate(0, 0, steerSpeed);
-        transform.Translate(0, moveSpeed, 0);
+        transform.Translate(0, move *moveSpeed, 0);
+        transform.Rotate(0, 0, steer * steerSpeed);
+        
     }
 }
