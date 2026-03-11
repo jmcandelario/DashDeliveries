@@ -173,7 +173,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      icecreamvandent_0: -7014995008732243981
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
