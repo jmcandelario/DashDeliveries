@@ -173,7 +173,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      512grassblockcutout_0: 7224647247715405668
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -173,7 +173,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      house1backmonster_0: -6443449294580780647
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

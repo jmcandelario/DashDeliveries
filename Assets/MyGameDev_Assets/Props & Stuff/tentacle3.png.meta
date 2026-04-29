@@ -173,7 +173,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      tentacle3_0: -2082797351311810079
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

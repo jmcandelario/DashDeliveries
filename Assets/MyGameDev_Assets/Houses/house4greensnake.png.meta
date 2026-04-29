@@ -173,7 +173,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      house4greensnake_0: 2646252244771486471
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

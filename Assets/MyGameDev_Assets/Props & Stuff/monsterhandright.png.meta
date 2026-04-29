@@ -173,7 +173,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      monsterhandright_0: -2241473836892038466
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -173,7 +173,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      streetlight_0: 2531258404794173883
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
