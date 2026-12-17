@@ -14,12 +14,14 @@ public class Delivery : MonoBehaviour
         {
             Debug.Log("Picked up package");
             hasPackage = true;
+            GetComponent<ParticleSystem>().Play();
             Destroy(collision.gameObject, PackageDelay);
         }
         else if (collision.CompareTag("Customer") && hasPackage) // if we bump into a customer and we have a package, then we can deliver it
         {
             Debug.Log("Delivered package");
             hasPackage = false;
+            GetComponent<ParticleSystem>().Stop();
         }
     }
 }
