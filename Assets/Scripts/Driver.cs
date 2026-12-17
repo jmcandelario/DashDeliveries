@@ -3,8 +3,25 @@ using UnityEngine.InputSystem;
 
 public class Driver : MonoBehaviour
 {
-    [SerializeField] float steerSpeed = 6f;
-    [SerializeField] float moveSpeed = 0.5f;
+    [SerializeField] float steerSpeed = 220f;
+    [SerializeField] float currentSpeed = 7f;
+    [SerializeField] float boostSpeed = 13f;
+    [SerializeField] float regularSpeed = 5f;
+
+    void OnTriggerEnter2D(Collider2D collision)
+    {
+        if(collision.CompareTag("Boost"))
+        {
+            currentSpeed = boostSpeed;
+            Debug.Log("Picked up boost");
+            Destroy(collision.gameObject);
+        }
+    }
+    void OnCollisionEnter2D(Collision2D collision)
+    {
+        currentSpeed = regularSpeed;
+        Debug.Log("Hit something");
+    }
 
     // Update is called once per frame
     void Update()
@@ -31,7 +48,7 @@ public class Driver : MonoBehaviour
             steer = -1f;
         }
 
-        float moveAmount = move * moveSpeed * Time.deltaTime;
+        float moveAmount = move * currentSpeed * Time.deltaTime;
         float steerAmount = steer * steerSpeed * Time.deltaTime;
 
         transform.Translate(0, moveAmount, 0);
