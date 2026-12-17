@@ -22,6 +22,7 @@ public class Delivery : MonoBehaviour
             Debug.Log("Delivered package");
             hasPackage = false;
             GetComponent<ParticleSystem>().Stop();
+            Destroy(collision.gameObject, 1.5f);
         }
     }
 }

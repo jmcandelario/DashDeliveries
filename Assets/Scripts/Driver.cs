@@ -1,12 +1,20 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using TMPro;
 
 public class Driver : MonoBehaviour
 {
     [SerializeField] float steerSpeed = 220f;
     [SerializeField] float currentSpeed = 7f;
-    [SerializeField] float boostSpeed = 13f;
-    [SerializeField] float regularSpeed = 5f;
+    [SerializeField] float boostSpeed = 10f;
+    [SerializeField] float regularSpeed = 7f;
+
+    [SerializeField] TMP_Text boostText;
+
+    void Start()
+    {
+        boostText.gameObject.SetActive(false);
+    }
 
     void OnTriggerEnter2D(Collider2D collision)
     {
@@ -14,13 +22,19 @@ public class Driver : MonoBehaviour
         {
             currentSpeed = boostSpeed;
             Debug.Log("Picked up boost");
+            boostText.gameObject.SetActive(true);
             Destroy(collision.gameObject);
         }
     }
     void OnCollisionEnter2D(Collision2D collision)
     {
-        currentSpeed = regularSpeed;
-        Debug.Log("Hit something");
+        if (collision.collider.CompareTag("WorldCollision"))
+        {
+            currentSpeed = regularSpeed;
+            Debug.Log("Hit something");
+            boostText.gameObject.SetActive(false);
+        }
+        
     }
 
     // Update is called once per frame
